@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://joybuycodes.github.io/joybuy-promo-code/sitemap.xml
